@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010920-C69E-SchutteTournamentMinimumForOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "16a82bb044c8af7cb784dc88e9e0369a03ff9290082ac5fa3e636f1147efb517",
+      "source": {
+        "revision": "18eb7203921a03948bf120ac7dd8c3f7de58fb74",
+        "path": "README.md",
+        "sha256": "8fe9f14ef21f82f7f153bbd0d0a0916072c6100fc41298d0702fc9c6c6d24d02",
+        "authors": [
+          "Schütte",
+          "Paul Erdős"
+        ],
+        "locator": "Section 1, p. 221, first paragraph on the generalized town problem",
+        "prior_credit": "Schütte observed the minimum, as credited by Erdős in 1982. The 1963 paper records the exact value, achieved by a directed three-cycle."
+      },
+      "reading": {
+        "en": {
+          "statement": "The smallest order of a tournament in which every set of $1$ vertices has a common external dominator is $3$. Order $3$ is attained and every admissible order is at least $3$.",
+          "title": "Minimum order in Schütte’s tournament problem for singletons",
+          "value": "The target certifies an attaining tournament and excludes every smaller order."
+        },
+        "zh": {
+          "statement": "若要求每个含 $1$ 个顶点的集合都有同一个集合外顶点支配其中各点，则满足这一要求的竞赛图最小阶为 $3$。存在一个 $3$ 阶例子，且每个可行阶数都至少为 $3$。",
+          "title": "Schütte 竞赛图问题的单点集情形最小阶",
+          "value": "目标同时验证达到该阶数的竞赛图存在，并排除所有更小阶数。"
+        }
+      }
+    }
+  }
 }
